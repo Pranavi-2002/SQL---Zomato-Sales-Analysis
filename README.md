@@ -50,7 +50,8 @@ The project is organized as follows:
 ## Data Model and ERD
 
 The database follows a schema designed to capture the core entities of a food delivery platform: customers, restaurants, orders, riders, and deliveries. The relationships between these entities are visualized in the ERD below.
-!(erd - zomato.png)
+<img width="1326" height="772" alt="erd - zomato" src="https://github.com/user-attachments/assets/7dcfbbfc-f19a-4444-b20d-1e5e7b043c8f" />
+
 
 ## Database Setup and Initialization
 
